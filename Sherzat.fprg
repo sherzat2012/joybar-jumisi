@@ -4,24 +4,25 @@
         <attribute name="name" value="Sherzat"/>
         <attribute name="authors" value="8Taq"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-12-16 03:20:17 "/>
-        <attribute name="created" value="OFRhcTtESUdJVEFMX1VaOzIwMjYtMTItMTY7IjAzOjE2OjA5ICI7MjMyNA=="/>
-        <attribute name="edited" value="OFRhcTtESUdJVEFMX1VaOzIwMjYtMTItMTY7IjAzOjIwOjE3ICI7MTsyNDI2"/>
+        <attribute name="saved" value="2026-12-18 03:33:55 "/>
+        <attribute name="created" value="OFRhcTtESUdJVEFMX1VaOzIwMjYtMTItMTg7IjAzOjEyOjU3ICI7MjMyNQ=="/>
+        <attribute name="edited" value="OFRhcTtESUdJVEFMX1VaOzIwMjYtMTItMTg7IjAzOjMzOjU1ICI7MTsyNDM0"/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
         <body>
-            <declare name="jasirinSan, san" type="Integer" array="False" size=""/>
-            <assign variable="jasirinSan" expression="67"/>
+            <declare name="san, PIN, balans, tanlaw, summa" type="Integer" array="False" size=""/>
+            <assign variable="PIN" expression="6767"/>
+            <output expression="&quot;PIN kirgiz&quot;" newline="True"/>
             <input variable="san"/>
-            <if expression="jasirinSan==san">
-                <then>
-                    <output expression="&quot;taptin&quot;" newline="True"/>
-                </then>
-                <else>
-                    <output expression="&quot;tappadin&quot;" newline="True"/>
-                </else>
-            </if>
+            <while expression="san !=PIN">
+                <output expression="&quot;qate PIN! qaytadan kirgiz&quot;" newline="True"/>
+                <input variable="san"/>
+            </while>
+            <assign variable="tanlaw" expression="-1"/>
+            <while expression="tanlaw !=0"/>
+            <output expression="&quot;1-balans, 2-pul aliw,3-pul saliw,0-shigiw&quot;" newline="True"/>
+            <input variable="tanlaw"/>
         </body>
     </function>
 </flowgorithm>
