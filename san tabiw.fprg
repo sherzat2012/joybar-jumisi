@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="san tabiw"/>
+        <attribute name="authors" value="8Taq"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-14 02:39:11 "/>
+        <attribute name="created" value="OFRhcTtESUdJVEFMX1VaOzIwMjYtMTItMTQ7IjAyOjMzOjM5ICI7MjMyMw=="/>
+        <attribute name="edited" value="OFRhcTtESUdJVEFMX1VaOzIwMjYtMTItMTQ7IjAyOjM5OjExICI7MTsyNDI3"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="san, x" type="Integer" array="False" size=""/>
+            <assign variable="x" expression="67"/>
+            <input variable="san"/>
+            <if expression="x==san">
+                <then>
+                    <output expression="&quot;taptin&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;tappadin&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
